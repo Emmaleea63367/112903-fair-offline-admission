@@ -1,0 +1,32 @@
+{
+  "records": [
+    {
+      "id": "nom-1",
+      "group": "northbay",
+      "event": "optics",
+      "holder": "mr-29",
+      "display": "Lin",
+      "key": "holder-a",
+      "effectiveAt": "2030-04-18T09:00:00Z"
+    },
+    {
+      "id": "nom-2",
+      "group": "northbay",
+      "event": "optics",
+      "holder": "mr-74",
+      "display": "Lin",
+      "key": "holder-b",
+      "effectiveAt": "2030-04-18T10:06:00Z",
+      "replaces": "nom-1"
+    },
+    {
+      "id": "nom-3",
+      "group": "eastwind",
+      "event": "optics",
+      "holder": "mr-12",
+      "display": "Lin",
+      "key": "holder-c",
+      "effectiveAt": "2030-04-18T09:16:00Z"
+    }
+  ]
+}

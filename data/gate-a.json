@@ -1,0 +1,38 @@
+{
+  "records": [
+    {
+      "id": "g-close",
+      "kind": "closed",
+      "window": "hall-44",
+      "permit": "optics/northbay/1",
+      "at": "2030-04-18T10:09:30Z",
+      "counterThrough": 30,
+      "observedAt": "2030-04-18T10:10:05Z"
+    },
+    {
+      "id": "g-entry",
+      "kind": "admitted",
+      "window": "hall-44",
+      "permit": "optics/northbay/1",
+      "at": "2030-04-18T10:08:11Z",
+      "counter": 29,
+      "observedAt": "2030-04-18T10:12:23Z"
+    },
+    {
+      "id": "g-settle",
+      "kind": "settled",
+      "window": "hall-44",
+      "permit": "optics/northbay/1",
+      "admission": "g-entry",
+      "observedAt": "2030-04-18T10:13:00Z"
+    },
+    {
+      "id": "g-unused",
+      "kind": "settled",
+      "window": "hall-44",
+      "permit": "optics/eastwind/1",
+      "admission": null,
+      "observedAt": "2030-04-18T10:13:01Z"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "records": [
+    {
+      "id": "hall-44",
+      "event": "optics",
+      "gate": "glass",
+      "gateKey": "gate-a",
+      "windowStart": "2030-04-18T09:55:00Z",
+      "windowEnd": "2030-04-18T10:10:00Z"
+    },
+    {
+      "id": "hall-45",
+      "event": "optics",
+      "gate": "glass",
+      "proposedGate": "maple",
+      "proposedGateKey": "gate-b",
+      "requestedAt": "2030-04-18T10:06:30Z"
+    },
+    {
+      "id": "hall-46",
+      "event": "audio",
+      "gate": "maple",
+      "gateKey": "gate-b",
+      "windowStart": "2030-04-18T10:07:00Z",
+      "windowEnd": "2030-04-18T10:24:00Z"
+    }
+  ]
+}

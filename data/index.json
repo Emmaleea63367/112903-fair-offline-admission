@@ -1,0 +1,36 @@
+[
+  {
+    "id": "roster",
+    "actions": []
+  },
+  {
+    "id": "venue",
+    "actions": []
+  },
+  {
+    "id": "gate-a",
+    "actions": []
+  },
+  {
+    "id": "gate-b",
+    "actions": []
+  },
+  {
+    "id": "holder-a",
+    "actions": [
+      "proof"
+    ]
+  },
+  {
+    "id": "holder-b",
+    "actions": [
+      "proof"
+    ]
+  },
+  {
+    "id": "holder-c",
+    "actions": [
+      "proof"
+    ]
+  }
+]

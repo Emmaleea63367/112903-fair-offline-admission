@@ -8,6 +8,8 @@
   },
   "scripts": {
     "start": "node lab/feeds.mjs",
+    "app": "node src/service.mjs",
+    "demo": "node demo/scenario.mjs",
     "test": "node --test"
   }
 }
